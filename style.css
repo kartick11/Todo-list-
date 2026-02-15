@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+
+    height: 100%;
+    width: 100%;
+}
+
+
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: cornflowerblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mid{
+    height: 80%;
+    width: 60%;
+    background-color: black;
+    border-radius: 20px;
+}
+
+
+header{
+    /* background-color: wheat; */
+    height: 15%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logodiv{
+    height: 70%;
+    width: 15%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid blue;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.logoname{
+    height: 55%;
+    width: 80%;
+    /* background-color: green; */
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    border-radius: 10px;
+    color: cornflowerblue;
+    
+    
+}
+
+.inp{
+    margin-top: 15px;
+    background-color: red;
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.inpdiv{
+    height: 100%;
+    width: 80%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    /* border-radius: 10px; */
+}
+
+
+.inptext input{
+    height: 100%;
+    width: 100%;
+    font-size: 25px;
+    border-radius:20px;
+
+}
+
+.lst{
+    height: 71.5%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lstdiv{
+    height: 90%;
+    width: 80%;
+    background-color: rgb(131, 131, 131);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.lstmain{
+    height: 95%;
+    width: 95%;
+    background-color: black;
+    color: black;
+    overflow-y: auto;
+    
+}
+
+
+
+.lstmain::-webkit-scrollbar { 
+    display: none;
+}
+
+.list{
+    margin-top: 10px;
+    margin-left: 5px;
+    width: 90%;
+    height: 13%;
+    background-color: cornflowerblue;
+    font-size: 30px;
+    text-align: start;
+    border-radius: 5px;
+}
+
+
+.inputbox{
+    height: 13%;
+    width: 100%;
+    background-color: cornflowerblue;
+    border-radius: 10px;
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
