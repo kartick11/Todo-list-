@@ -1,2 +1,14 @@
-# Todo-list-
-My first project — a simple To-Do List app built using HTML, CSS, and JavaScript to practice basic web development skills and task management functionality.
+# To-Do List App
+
+This is my first project built using HTML, CSS, and JavaScript.  
+It allows users to add, delete, and manage daily tasks in a simple and clean interface.
+
+## Features
+- Add tasks
+- Delete tasks
+- Mark tasks as completed
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
